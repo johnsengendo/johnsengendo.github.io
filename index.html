@@ -399,6 +399,86 @@
     @media (min-width: 601px) and (max-width: 900px) {
       .certs-grid { grid-template-columns: repeat(2, 1fr); }
     }
+
+    /* Collaborations and Professional Service layout */
+.collab-service-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* Right section divider */
+.service-section {
+    border-left: 1px solid var(--border-color, #d8d5cd);
+    padding-left: 35px;
+}
+
+/* Conference content */
+.service-content {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.conference-logo-link {
+    display: block;
+    flex-shrink: 0;
+}
+
+.conference-logo {
+    width: 125px;
+    height: auto;
+    max-height: 100px;
+    object-fit: contain;
+    transition: opacity 0.2s ease;
+}
+
+.conference-logo-link:hover .conference-logo {
+    opacity: 0.75;
+}
+
+/* Service information */
+.service-details h3 {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.service-details p {
+    font-size: 13px;
+    margin: 0 0 12px;
+    color: #777;
+}
+
+.service-link {
+    font-size: 11px;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    .collab-service-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .service-section {
+        border-left: none;
+        border-top: 1px solid var(--border-color, #d8d5cd);
+        padding-left: 0;
+        padding-top: 25px;
+    }
+
+    .service-content {
+        margin-top: 20px;
+    }
+}
   </style>
 </head>
 <body>
@@ -587,7 +667,7 @@
          rel="noopener noreferrer"
          class="conference-logo-link">
 
-        <img src="YOUR_IEEE_ICCC_2027_LOGO_URL"
+        <img src="https://github.com/johnsengendo/johnsengendo.github.io/blob/main/vcc.png"
              alt="IEEE ICCC 2027 Conference Logo"
              class="conference-logo">
       </a>
